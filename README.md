@@ -4,7 +4,7 @@ Aplikasi katalog destinasi wisata Sumatera Utara yang dikembangkan menggunakan F
 
 ## 1. Identitas Mahasiswa
 
-- **Nama:** Dwi Nina Putri Anak Kampung
+- **Nama:** Dwi Nina Putri Anakampun
 - **NIM:** 4241250010
 - **Mata Kuliah:** Pemrograman Mobile
 - **Tugas:** Tugas Rutin 6
